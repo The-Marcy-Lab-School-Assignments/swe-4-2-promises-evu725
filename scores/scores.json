@@ -67,13 +67,13 @@
       "MoTe8": 0
     },
     "From Scratch Tests": {
-      "FrScTe1": 0,
-      "FrScTe2": 0,
-      "FrScTe3": 0,
-      "FrScTe4": 0,
-      "FrScTe5": 0,
-      "FrScTe6": 0,
-      "FrScTe7": 0,
+      "FrScTe1": 1,
+      "FrScTe2": 1,
+      "FrScTe3": 1,
+      "FrScTe4": 1,
+      "FrScTe5": 1,
+      "FrScTe6": 1,
+      "FrScTe7": 1,
       "FrScTe8": 0,
       "FrScTe9": 0,
       "FrScTe10": 0,
@@ -82,7 +82,7 @@
   },
   "humanReadable": {
     "Modify Tests": "2/8",
-    "finalTestScore": "FINAL SCORE: 2/19",
-    "From Scratch Tests": "0/11"
+    "finalTestScore": "FINAL SCORE: 9/19",
+    "From Scratch Tests": "7/11"
   }
 }
